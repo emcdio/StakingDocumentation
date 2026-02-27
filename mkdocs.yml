@@ -4,9 +4,6 @@ site_author: EMCD
 site_url: https://chist100.github.io/StakingDocumentation/
 
 # Repository
-repo_name: chist100/StakingDocumentation
-repo_url: https://github.com/chist100/StakingDocumentation
-edit_uri: edit/main/
 
 # Copyright
 copyright: Copyright &copy; 2024 EMCD. All rights reserved.
