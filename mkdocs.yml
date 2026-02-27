@@ -1,0 +1,342 @@
+site_name: EMCD Staking Platform
+site_description: Enterprise-grade staking infrastructure for institutions, exchanges, and wallets
+site_author: EMCD
+site_url: https://docs.emcd.io
+
+# Repository
+repo_name: EMCD/staking-docs
+repo_url: https://github.com/EMCD/staking-docs
+edit_uri: edit/main/
+
+# Copyright
+copyright: Copyright &copy; 2024 EMCD. All rights reserved.
+
+# Theme configuration
+theme:
+  name: material
+  language: en
+  palette:
+    # Light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.follow
+    - toc.integrate
+
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      note: octicons/tag-16
+      abstract: octicons/checklist-16
+      info: octicons/info-16
+      tip: octicons/squirrel-16
+      success: octicons/check-16
+      question: octicons/question-16
+      warning: octicons/alert-16
+      failure: octicons/x-circle-16
+      danger: octicons/zap-16
+      bug: octicons/bug-16
+      example: octicons/beaker-16
+      quote: octicons/quote-16
+
+# Plugins
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+      auto_caption: false
+      caption_position: bottom
+
+# Extensions
+markdown_extensions:
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+  # Python Markdown Extensions
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# Extra
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/EMCD
+      name: EMCD on GitHub
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/EMCD
+      name: EMCD on Twitter
+    - icon: fontawesome/solid/globe
+      link: https://emcd.io
+      name: EMCD Website
+
+  analytics:
+    feedback:
+      title: Was this page helpful?
+      ratings:
+        - icon: material/emoticon-happy-outline
+          name: This page was helpful
+          data: 1
+          note: >-
+            Thanks for your feedback!
+        - icon: material/emoticon-sad-outline
+          name: This page could be improved
+          data: 0
+          note: >-
+            Thanks for your feedback! Help us improve by
+            <a href="https://github.com/EMCD/staking-docs/issues/new" target="_blank" rel="noopener">creating an issue</a>.
+
+# Navigation structure
+nav:
+  - Home:
+    - Welcome: README.md
+    - Documentation Index: 00-INDEX.md
+
+  - Getting Started:
+    - Platform Overview: 01-overview.md
+    - Authentication: 02-authentication.md
+    - Quick Start Guide: 03-get-started.md
+    - Networks Supported: networks-supported.md
+    - Planning Guide: planning-considerations.md
+
+  - Unified Staking API:
+    - Overview: unified-api-overview.md
+    - Getting Started: unified-api-getting-started.md
+    - Networks: unified-api-networks.md
+    - Transaction Signing: unified-api-signing-transaction.md
+    - Network Guides:
+      - Aptos: unified-api-aptos.md
+      - Avail: unified-api-avail.md
+      - Babylon: unified-api-babylon.md
+      - Babylon PoS: unified-api-babylon-pos.md
+      - Cardano: unified-api-cardano.md
+      - Celestia: unified-api-celestia.md
+      - Cosmos: unified-api-cosmos.md
+      - Ethereum: unified-api-ethereum.md
+      - Hyperliquid: unified-api-hyperliquid.md
+      - Near: unified-api-near.md
+      - Osmosis: unified-api-osmosis.md
+      - Polkadot: unified-api-polkadot.md
+      - Polygon: unified-api-polygon.md
+      - Sei: unified-api-sei.md
+      - Solana: unified-api-solana.md
+      - Story Protocol: unified-api-story-protocol.md
+      - Sui: unified-api-sui.md
+      - Tezos: unified-api-tezos.md
+      - The Graph: unified-api-the-graph.md
+      - TON: unified-api-ton.md
+    - Advanced:
+      - Unlimited API: unlimited-unified-api.md
+
+  - Direct Staking API:
+    - Overview: staking-overview.md
+    - Networks: networks-supported-staking-api.md
+    - Aptos:
+      - Overview: overview-aptos.md
+      - Getting Started: getting-started-aptos.md
+      - Withdrawal: withdrawal-aptos.md
+      - Signing: signing-transaction-aptos.md
+    - Avail:
+      - Overview: overview-avail.md
+      - Withdrawal: withdrawal-avail.md
+      - Signing: signing-transaction-avail.md
+    - Babylon:
+      - Overview: overview-babylon.md
+      - Signing: signing-transaction-babylon.md
+    - Babylon PoS:
+      - Overview: overview-baby.md
+      - Withdrawal: withdrawal-baby.md
+      - Signing: signing-transaction-baby.md
+    - Celestia:
+      - Overview: overview-celestia.md
+      - Getting Started: getting-started-celestia.md
+      - Withdrawal: withdrawal-celestia.md
+      - Signing: signing-transaction-celestia.md
+    - Cosmos:
+      - Overview: overview-cosmos.md
+      - Withdrawal: withdrawal-cosmos.md
+      - Signing: signing-transaction-cosmos.md
+    - dYdX:
+      - Overview: dydx.md
+      - Signing: dydx-transaction-signing.md
+    - Ethereum:
+      - Overview: overview-eth.md
+      - Complete Guide: ethereum-staking-a-comprehensive-guide.md
+      - Initial Staking: initial-staking.md
+      - Incremental Staking: incremental-staking-tops-up.md
+      - Partial Withdrawals: partial-withdrawals.md
+      - Withdrawal: withdrawal-eth.md
+      - Signing: signing-transaction-eth.md
+      - Pectra Upgrade: pectra-overview.md
+      - Validator Consolidation: validator-consolidation.md
+    - Hyperliquid:
+      - Overview: overview-hyperliquid.md
+      - Withdrawal: withdrawal-hyperliquid.md
+      - Signing: signing-transaction-hyperliquid.md
+    - Monad:
+      - Overview: overview-monad.md
+      - Withdrawal: withdrawal-monad.md
+      - Signing: signing-transaction-monad.md
+    - Osmosis:
+      - Overview: overview-osmosis.md
+      - Withdrawal: withdrawal-osmosis.md
+      - Signing: signing-transaction-osmosis.md
+    - Polkadot:
+      - Overview: overview-polkadot.md
+      - Offline Signing: signing-transaction-offline-polkadot.md
+    - Polygon:
+      - Overview: overview-polygon.md
+      - Withdrawal: withdrawal-polygon.md
+      - Signing: signing-transaction-polygon.md
+    - Sei:
+      - Overview: overview-sei.md
+      - Withdrawal: withdrawal-sei.md
+      - Signing: signing-transaction-sei.md
+    - Solana:
+      - Overview: overview-solana.md
+      - Withdrawal: withdrawal-solana.md
+      - Signing: signing-transaction-solana.md
+    - Story Protocol:
+      - Overview: overview-story.md
+      - Withdrawal: withdrawal-story.md
+      - Signing: signing-transaction-story.md
+    - Sui:
+      - Overview: overview-sui.md
+      - Withdrawal: withdrawal-sui.md
+      - Signing: signing-transaction-sui.md
+    - TON:
+      - Overview: overview-ton.md
+      - Withdrawal: withdrawal-ton.md
+      - Signing: signing-transaction-ton.md
+    - Tron:
+      - Overview: overview-tron.md
+      - Withdrawal: withdrawal-tron.md
+      - Signing: signing-transaction-tron.md
+    - Additional:
+      - Cardano Signing: cardano-transaction-signing.md
+      - Near Signing: near-signing-transaction.md
+      - Tezos Signing: tezos-transaction-signing.md
+      - Direct Staking Guide: direct-staking.md
+
+  - Restaking API:
+    - Overview: restaking-overview.md
+    - Ethereum Restaking: restaking-eth.md
+    - Withdrawal: withdrawal-restaking.md
+
+  - DVT Staking:
+    - Overview: overview-dvt-solutions.md
+    - SSV Network v1.0:
+      - Overview: ssv-10-overview.md
+      - Getting Started: getting-started-ssv-10.md
+      - Withdrawal: withdrawal-ssv-10.md
+      - Trezor Integration: getting-started-ssv-trezor.md
+    - SSV Network v3.1:
+      - Overview: ssv-31-overview.md
+      - Getting Started: getting-started-ssv-31.md
+      - Withdrawal: withdrawal-ssv-31.md
+
+  - Pooled Staking API:
+    - Overview: pooled-staking-overview.md
+    - Getting Started: pooled-staking-getting-started.md
+    - Withdrawal: withdrawal.md
+    - Transaction Signing: pooled-staking-signing-transaction.md
+
+  - Analytics & Data API:
+    - Overview: overview.md
+    - Networks: networks-supported-data-api.md
+    - Getting Started: getting-started-data-api.md
+    - Network Data: network.md
+    - Validator Data: validator.md
+    - Delegator Data: data-delegator.md
+
+  - SDKs:
+    - Staking SDK:
+      - Overview: staking-sdk.md
+      - StakingApiClient: staking-sdk-stakingapiclient.md
+      - Solana Deactivate: staking-sdk-solana-deactivate.md
+      - Solana Withdraw: staking-sdk-solana-withdraw.md
+    - Signer SDK:
+      - Overview: signer-sdk-overview.md
+      - Getting Started: signer-sdk-getting-started.md
+
+  - AI & Automation:
+    - AI Overview: overview-ai.md
+    - MCP Integration: mcp.md
+    - LLM Documentation: llms.md
+
+  - Support:
+    - FAQ: faq.md
+    - Contacts: contacts.md
